@@ -47,7 +47,7 @@ Replace `<bridge-ip>` with the IP address of your bridge; you can find it in the
 
 **In VS Code:** open this folder, choose target `esp32s3` and the board's port at the bottom, and click the flame icon (Build, Flash and Monitor).
 
-**In the terminal or through Claude Code:**
+**In the terminal:**
 
 ```bash
 . ~/.espressif/tools/activate_idf_v5.5.3.sh  # installed through EIM
